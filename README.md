@@ -79,7 +79,8 @@ No build tools are required.
 
 ## Deployment
 
-This site is deployed through GitHub Pages from the repository root.
+This site is deployed through GitHub Pages with a dedicated GitHub Actions
+workflow that publishes the static files from `main`.
 
 ## License
 
