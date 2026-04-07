@@ -32,20 +32,20 @@ Private internship project for a LARP registration flow.
 
 ### [Bloglist](https://bloglist-dunc.onrender.com/)
 
-Featured app from FullStack Open coursework.
+Featured full-stack app from my Full Stack Open coursework.
 
 - **Repo:** https://github.com/mashalink/FullStack
 - **Demo login:** `demo` / `demopass`
-- **Focus:** React frontend with a Node/Express API, persisted auth, post creation, likes, comments, delete-own-post flow, and test coverage
-- **Tech:** React, Redux, React Router, Node.js, Express, MongoDB
+- **Focus:** React frontend with a Node.js/Express API and MongoDB, authenticated create/like/comment/delete-own-blog flow, persisted auth, routing, state management, and automated test coverage
+- **Tech:** React, Redux Toolkit, React Router, Node.js, Express, MongoDB
 
-### [HR App](https://hrapp-1-y52h.onrender.com/)
+### [HR App](https://hrappsite.onrender.com/)
 
-Employee-management app with a React/Vite frontend and a Render-hosted JSON Server backend.
+Full-stack employee management app with a separate React/Vite frontend and Express API backed by PostgreSQL and Sequelize.
 
 - **Repo:** https://github.com/mashalink/hrApp
-- **Focus:** browsing employees, adding and editing records, and probation/anniversary reminders in a simple admin UI
-- **Tech:** React, Vite, React Router, Axios, Material UI, JSON Server
+- **Focus:** browsing employees, adding and editing records, and highlighting probation and anniversary reminders in a clean admin interface
+- **Tech:** React, Vite, React Router, Material UI, Node.js, Express, PostgreSQL, Sequelize
 
 ## CI
 
