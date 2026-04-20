@@ -1,6 +1,6 @@
 # Maria Link — Web Portfolio
 
-[Live](https://mashalink.github.io/web-portfolio/) | [Repo](https://github.com/mashalink/web-portfolio) | [![CI](https://github.com/mashalink/web-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/mashalink/web-portfolio/actions/workflows/ci.yml)
+[Live](https://mashalink.github.io/webPortfolio/) | [Repo](https://github.com/mashalink/web-portfolio) | [![CI](https://github.com/mashalink/web-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/mashalink/web-portfolio/actions/workflows/ci.yml)
 
 A responsive static portfolio built with plain HTML, CSS, and JavaScript. It is available in English, Russian, and Finnish, supports light and dark themes, and highlights current internship work plus two featured public projects.
 
